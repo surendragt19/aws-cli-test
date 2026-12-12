@@ -3,7 +3,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get('/', (req, res) => {
-  res.send('Hello from Surendra DevOps demo app!');
+  res.send('Hello from version 1.1 - deployed via ECR!');
 });
 
 app.get('/health', (req, res) => {
